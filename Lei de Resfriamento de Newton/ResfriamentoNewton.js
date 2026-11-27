@@ -749,7 +749,7 @@ class ResfriamentoNewton {
     ctx.lineWidth = 2;
     ctx.setLineDash([7,4]);
     ctx.stroke();
-    ctx.setLineDash([];
+    ctx.setLineDash([]);
 
 
     // ==========================================================
