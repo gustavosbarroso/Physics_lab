@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lei do Resfriamento de Newton</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f2f2f2;
+      color: #253244;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .container {
+      width: min(1250px, 96vw);
+      margin: 24px auto;
+      background: #fff;
+      border-radius: 16px;
+      padding: 22px 24px 26px;
+      box-shadow: 0 8px 30px rgba(30,45,60,.12);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    h1 {
+      font-size: 1.45rem;
+      margin: 0;
+    }
+
+    .subtitle {
+      color: #657487;
+      font-size: .92rem;
+      margin-top: 6px;
+    }
+
+    .hud {
+      background: #edf3f8;
+      border: 1px solid #d8e2ec;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-weight: 600;
+      font-size: .95rem;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fafbfd;
+      border: 1px solid #e3e8ed;
+      border-radius: 12px;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 18px;
+      margin: 20px 4px 6px;
+    }
+
+    .control {
+      background: #f7f9fb;
+      border: 1px solid #e4eaf0;
+      padding: 14px 16px;
+      border-radius: 12px;
+    }
+
+    .control label {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: .92rem;
+      margin-bottom: 10px;
+      gap: 12px;
+    }
+
+    .value {
+      color: #d64b42;
+      min-width: 64px;
+      text-align: right;
+    }
+
+    input[type=range] {
+      width: 100%;
+      accent-color: #e45b4f;
+      cursor: pointer;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    button {
+      border: 0;
+      border-radius: 9px;
+      padding: 10px 18px;
+      font-weight: 600;
+      cursor: pointer;
+      background: #34495e;
+      color: white;
+    }
+
+    button:hover {
+      filter: brightness(1.12);
+    }
+
+    button.secondary {
+      background: #e9eef3;
+      color: #34495e;
+    }
+
+    @media(max-width:760px) {
+      .controls {
+        grid-template-columns: 1fr;
+      }
+
+      .container {
+        padding: 14px;
+      }
+
+      h1 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header>
+      <div>
+        <h1>Lei do Resfriamento de Newton</h1>
+        <div class="subtitle">
+          Evolução da temperatura · RK4 e solução analítica
+        </div>
+      </div>
+
+      <div class="hud" id="hud">
+        Tempo: 0,00 s · Temperatura: -- °C
+      </div>
+    </header>
+
+    <canvas
+      id="simCanvas"
+      width="1200"
+      height="610"
+      aria-label="Simulação do resfriamento de um líquido e gráfico de temperatura">
+    </canvas>
+
+    <section class="controls">
+
+      <div class="control">
+        <label for="sliderT0">
+          Temperatura inicial (°C)
+          <span class="value" id="valT0">90</span>
+        </label>
+
+        <input
+          id="sliderT0"
+          type="range"
+          min="40"
+          max="100"
+          step="1"
+          value="90"
+        />
+      </div>
+
+      <div class="control">
+        <label for="sliderTamb">
+          Temperatura ambiente (°C)
+          <span class="value" id="valTamb">25</span>
+        </label>
+
+        <input
+          id="sliderTamb"
+          type="range"
+          min="10"
+          max="35"
+          step="1"
+          value="25"
+        />
+      </div>
+
+      <div class="control">
+        <label for="sliderK">
+          Constante de resfriamento (k)
+          <span class="value" id="valK">0,08</span>
+        </label>
+
+        <input
+          id="sliderK"
+          type="range"
+          min="0.01"
+          max="0.30"
+          step="0.01"
+          value="0.08"
+        />
+      </div>
+
+    </section>
+
+    <div class="actions">
+      <button id="restartBtn">Reiniciar simulação</button>
+      <button id="pauseBtn" class="secondary">Pausar</button>
+    </div>
+
+  </main>
+
+  <script src="ResfriamentoNewton.js"></script>
+
+</body>
+</html>
