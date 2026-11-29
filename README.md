@@ -198,7 +198,7 @@ Simulação do resfriamento de um líquido em um copo. Nela, a temperatura inici
 
 Simulação do aquecimento de uma panela por meio de um forno solar parabólico. Nesta simulação, o usuário controla a Absorvidade (α) da panela, a Temperatura inicial, a massa da panela, a área exposta a radiação solar e a irradiância do Sol. É possível observar também a temperatura ambiente mudar conforme o dia passa, tal como acontece no dia a dia.
 
-**[▶ Abrir simulação]([https://gustavosbarroso.github.io/Physics_lab/Forno%20solar/FornoSolar.html)**
+**[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/Forno%20solar/FornoSolar.html)**
 
 
 ---
