@@ -192,7 +192,7 @@ Simulação do resfriamento de um líquido em um copo. Nela, a temperatura inici
 
 **[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/Lei%20de%20Resfriamento%20de%20Newton/ResfriamentoNewton.html)**
 
-### XXII.[Aquecimento de Forno solar]([https://gustavosbarroso.github.io/Physics_lab/Forno%20solar/FornoSolar.html)**
+### XXII. [Aquecimento de Forno solar]([https://gustavosbarroso.github.io/Physics_lab/Forno%20solar/FornoSolar.html)
 
 <img width="1180" height="569" alt="image" src="https://github.com/user-attachments/assets/2526dafd-4708-461a-aa74-533b0077e4d5" />
 
