@@ -192,6 +192,23 @@ Simulação do resfriamento de um líquido em um copo. Nela, a temperatura inici
 
 **[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/Lei%20de%20Resfriamento%20de%20Newton/ResfriamentoNewton.html)**
 
+### XXI. [Lei de Resfriamento de Newton](https://gustavosbarroso.github.io/Physics_lab/Lei%20de%20Resfriamento%20de%20Newton/ResfriamentoNewton.html)
+
+<img width="1207" height="603" alt="image" src="https://github.com/user-attachments/assets/6aed5e52-6931-45f5-a030-0a79e0c3c238" />
+
+Simulação do resfriamento de um líquido em um copo. Nela, a temperatura inicial do sistema, a temperatura ambiente e o coeficiente de resfriamento (k) são variáveis que você pode controlar.
+
+**[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/Lei%20de%20Resfriamento%20de%20Newton/ResfriamentoNewton.html)**
+
+### XXII. [Aquecimento de Forno solar]([https://gustavosbarroso.github.io/Physics_lab/Forno%20solar/FornoSolar.html])
+
+<img width="1180" height="569" alt="image" src="https://github.com/user-attachments/assets/2526dafd-4708-461a-aa74-533b0077e4d5" />
+
+Simulação do aquecimento de uma panela por meio de um forno solar parabólico. Nesta simulação, o usuário controla a Absorvidade (α) da panela, a Temperatura inicial, a massa da panela, a área exposta a radiação solar e a irradiância do Sol. É possível observar também a temperatura ambiente mudar conforme o dia passa, tal como acontece no dia a dia.
+
+**[▶ Abrir simulação]([https://gustavosbarroso.github.io/Physics_lab/Forno%20solar/FornoSolar.html)**
+
+
 ---
 
 ## 📄 LICENÇA
