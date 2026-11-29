@@ -184,7 +184,7 @@ Simulação de efeito fotoelétrico sob uma placa metálica em que se controla a
 
 **[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/Efeito_fotoeletrico/)**
 
-### XXI. [Lei de Resfriamento de Newton](https://gustavosbarroso.github.io/Physics_lab/Lei%20de%20Resfriamento%20de%20Newton/ResfriamentoNewton.html)
+### XXI. [Lei de Resfriamento de Newton](https://gustavosbarroso.github.io/Physics_lab/Lei%20de%20Resfriamento%20de%20Newton/ResfriamentoNewton.html)**
 
 <img width="1207" height="603" alt="image" src="https://github.com/user-attachments/assets/6aed5e52-6931-45f5-a030-0a79e0c3c238" />
 
@@ -192,7 +192,7 @@ Simulação do resfriamento de um líquido em um copo. Nela, a temperatura inici
 
 **[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/Lei%20de%20Resfriamento%20de%20Newton/ResfriamentoNewton.html)**
 
-### XXII. [Aquecimento de Forno solar]([https://gustavosbarroso.github.io/Physics_lab/Forno%20solar/FornoSolar.html])
+### XXII. [Aquecimento de Forno solar]([https://gustavosbarroso.github.io/Physics_lab/Forno%20solar/FornoSolar.html])**
 
 <img width="1180" height="569" alt="image" src="https://github.com/user-attachments/assets/2526dafd-4708-461a-aa74-533b0077e4d5" />
 
