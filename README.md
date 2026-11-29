@@ -184,6 +184,14 @@ Simulação de efeito fotoelétrico sob uma placa metálica em que se controla a
 
 **[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/Efeito_fotoeletrico/)**
 
+### XXI. [Lei de Resfriamento de Newton](https://gustavosbarroso.github.io/Physics_lab/Lei%20de%20Resfriamento%20de%20Newton/ResfriamentoNewton.html)
+
+<img width="1207" height="603" alt="image" src="https://github.com/user-attachments/assets/6aed5e52-6931-45f5-a030-0a79e0c3c238" />
+
+Simulação do resfriamento de um líquido em um copo. Nela, a temperatura inicial do sistema, a temperatura ambiente e o coeficiente de resfriamento (k) são variáveis que você pode controlar.
+
+**[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/Lei%20de%20Resfriamento%20de%20Newton/ResfriamentoNewton.html)**
+
 ---
 
 ## 📄 LICENÇA
