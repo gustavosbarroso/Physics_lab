@@ -211,7 +211,10 @@ Simulação da emissão de radiação térmica de uma estrela por meio da Lei de
 
 ### XXIV. [Lei de Fourier](https://gustavosbarroso.github.io/Physics_lab/Fourier/Fourier.html) 
 
+<img width="1195" height="604" alt="image" src="https://github.com/user-attachments/assets/9c04d18f-2a55-4aa7-aa02-9f94a156ada5" />
+
 Simulação da condução de calor entre dois corpos conectados por uma barra condutora. Nesta simulação, o usuário controla as temperaturas iniciais dos corpos, a condutividade térmica do material, a área transversal e o comprimento da barra. É possível acompanhar a transferência de energia térmica ao longo do tempo, observando a evolução das temperaturas dos corpos até o equilíbrio térmico, além de comparar os resultados da integração numérica pelo método RK4 com a solução analítica.
+
 ---
 
 ## 📄 LICENÇA
