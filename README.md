@@ -1,4 +1,4 @@
-<img width="1194" height="601" alt="image" src="https://github.com/user-attachments/assets/67291601-7802-47fe-82d8-bb8d23d11672" /># Physics_lab
+# Physics_lab
 
 Simulações construídas para funcionar como **laboratórios virtuais interativos de Física** para professores e estudantes.
 
