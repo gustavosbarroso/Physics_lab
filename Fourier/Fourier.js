@@ -314,8 +314,8 @@ class FourierSimulation {
     ctx.fillStyle = "#000000";
     ctx.font = "bold 17px Arial";
 
-    ctx.fillText("QUENTE", 137, 428);
-    ctx.fillText("FRIO", 462, 428);
+    ctx.fillText("QUENTE", 137, 430);
+    ctx.fillText("FRIO", 462, 430);
 
     // Fluxo orientado do quente para o frio
     ctx.strokeStyle = "#34495e";
