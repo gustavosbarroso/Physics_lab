@@ -1,4 +1,4 @@
-# Physics_lab
+<img width="1194" height="601" alt="image" src="https://github.com/user-attachments/assets/67291601-7802-47fe-82d8-bb8d23d11672" /># Physics_lab
 
 Simulações construídas para funcionar como **laboratórios virtuais interativos de Física** para professores e estudantes.
 
@@ -201,6 +201,17 @@ Simulação do aquecimento de uma panela por meio de um forno solar parabólico.
 **[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/Forno%20solar/FornoSolar.html)**
 
 
+### XXIII. [Lei de Stephan-Boltzmann](https://gustavosbarroso.github.io/Physics_lab/StefanBoltzmann/StefanBoltzmann.html) 
+
+<img width="1194" height="601" alt="image" src="https://github.com/user-attachments/assets/df61b9b7-0f81-402b-bd30-670d5f5dbf66" />
+
+Simulação da emissão de radiação térmica de uma estrela por meio da Lei de Stefan-Boltzmann. Nesta simulação, o usuário controla a temperatura e o raio da estrela, podendo observar como esses parâmetros influenciam a potência total irradiada e sua luminosidade em relação ao Sol. É possível visualizar também a variação da coloração da estrela com a temperatura, além do comprimento de onda de máxima emissão, calculado pela Lei do Deslocamento de Wien.
+
+**[▶ Abrir simulação](https://gustavosbarroso.github.io/Physics_lab/StefanBoltzmann/StefanBoltzmann.html)**
+
+### XXIV. [Lei de Fourier](https://gustavosbarroso.github.io/Physics_lab/Fourier/Fourier.html) 
+
+Simulação da condução de calor entre dois corpos conectados por uma barra condutora. Nesta simulação, o usuário controla as temperaturas iniciais dos corpos, a condutividade térmica do material, a área transversal e o comprimento da barra. É possível acompanhar a transferência de energia térmica ao longo do tempo, observando a evolução das temperaturas dos corpos até o equilíbrio térmico, além de comparar os resultados da integração numérica pelo método RK4 com a solução analítica.
 ---
 
 ## 📄 LICENÇA
