@@ -1,3 +1,4 @@
+
 class FourierSimulation {
   constructor(canvas) {
     this.canvas = canvas;
@@ -311,12 +312,6 @@ class FourierSimulation {
     ctx.lineTo(525, 255);
     ctx.fill();
 
-    ctx.fillStyle = "#000000";
-    ctx.font = "bold 17px Arial";
-
-    ctx.fillText("QUENTE", 137, 430);
-    ctx.fillText("FRIO", 462, 430);
-
     // Fluxo orientado do quente para o frio
     ctx.strokeStyle = "#34495e";
     ctx.lineWidth = 4;
@@ -351,8 +346,21 @@ class FourierSimulation {
       445
     );
 
+    // Termômetros
     this.drawThermometer(ctx, 137, T1);
     this.drawThermometer(ctx, 462, T2);
+
+    // Identificação dos corpos: texto preto
+    ctx.save();
+
+    ctx.fillStyle = "#000000";
+    ctx.font = "bold 17px Arial";
+    ctx.textAlign = "center";
+
+    ctx.fillText("QUENTE", 137, 445);
+    ctx.fillText("FRIO", 462, 445);
+
+    ctx.restore();
 
     ctx.fillStyle = "#657487";
     ctx.font = "13px Arial";
