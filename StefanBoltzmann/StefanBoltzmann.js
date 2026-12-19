@@ -136,11 +136,11 @@ class StefanBoltzmann {
     ctx.stroke();
 
     ctx.textAlign = "center";
-    ctx.fillStyle = "#fff";
+    ctx.fillStyle = "#000";
     ctx.font = "bold 22px Arial";
     ctx.fillText(`T = ${T.toFixed(0)} K`, cx, 475);
 
-    ctx.fillStyle = "#d4dbea";
+    ctx.fillStyle = "#000";
     ctx.font = "16px Arial";
     ctx.fillText(`R = ${R.toFixed(1).replace(".", ",")} × 10⁸ m`, cx, 502);
 
